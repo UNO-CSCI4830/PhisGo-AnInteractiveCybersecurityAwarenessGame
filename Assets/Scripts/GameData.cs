@@ -37,6 +37,30 @@ public static class GameData
         currentEmailIndex = -1;  // start with no email selected
     }
 
+    /*
+    FOR TESTS ONLY. Replaces the random scam/safe statuses with known values (0 = scam,
+    1 = safe) so test results are the same every run. The values are copied, so
+    changing the array afterwards does not affect GameData.
+    This method is "internal": only this assembly and the test assembly can call it
+    (see AssemblyInfo.cs).
+    */
+    internal static void SetStatusesForTests(int[] statuses)
+    {
+        for (int i = 0; i < NUM_EMAILS; i++)
+        {
+            emailStatus[i] = statuses[i];
+        }
+    }
+
+    /*
+    FOR TESTS ONLY. Sets the current email back to -1 (none selected). GameData is
+    static, so without this reset one test's data would carry into the next test.
+    */
+    internal static void ResetCurrentEmailForTests()
+    {
+        currentEmailIndex = -1;
+    }
+
     // Getter for emailStatus
     public static int getEmailStatus(int index)
     {
