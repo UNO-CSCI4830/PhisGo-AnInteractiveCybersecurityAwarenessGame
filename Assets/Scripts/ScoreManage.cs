@@ -75,4 +75,12 @@ public class ScoreManager : MonoBehaviour
             scoreText.text = "Score: " + score;
         }
     }
+    /*
+    This method returns the value of current score. 
+    Example use from outside class: ScoreManager.GetScore()
+    */
+    public int GetScore()
+    {
+        return score;
+    }
 }
