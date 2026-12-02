@@ -11,6 +11,9 @@ public static class ProgressTracker
     // keeps track of which emails in the inbox have been completed
     internal static bool[] completed = new bool[GameData.NUM_EMAILS];
 
+    // keep track of number of correct and incorrect answers
+    private static int numCorrect = 0;
+    private static int numIncorrect = 0;
 
     /*
     This method sets everything in the "completed" array to false. This is the desired
@@ -68,5 +71,29 @@ public static class ProgressTracker
         }
 
         return true; // only reaches here if all emails were complete
+    }
+
+    // this method increases the count of correct answers
+    public static void MarkCorrect()
+    {
+        numCorrect++;
+    }
+
+    // this method increases the count of incorrect answers
+    public static void MarkIncorrect()
+    {
+        numIncorrect++;
+    }
+
+    // this is the getter for number of correct answers
+    public static int GetCorrect()
+    {
+        return numCorrect;
+    }
+
+    // this is the getter for number of Incorrect answers
+    public static int GetIncorrect()
+    {
+        return numIncorrect;
     }
 }

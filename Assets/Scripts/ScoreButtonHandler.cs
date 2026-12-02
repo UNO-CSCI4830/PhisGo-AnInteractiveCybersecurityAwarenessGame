@@ -48,6 +48,9 @@ public class ScoreButtonHandler : MonoBehaviour
 
             // Mark this location complete
             ProgressTracker.MarkComplete(currentIndex);
+
+            // Record a correct answer
+            ProgressTracker.MarkCorrect();
             
         // Case where answer is incorrect
         } else {
@@ -59,6 +62,9 @@ public class ScoreButtonHandler : MonoBehaviour
 
             // Mark this location complete
             ProgressTracker.MarkComplete(currentIndex);
+
+            // Record an incorrect answer
+            ProgressTracker.MarkIncorrect();
         }        
     }
 

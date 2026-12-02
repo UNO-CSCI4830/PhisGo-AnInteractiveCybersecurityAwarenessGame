@@ -77,7 +77,7 @@ public class ScoreManager : MonoBehaviour
     }
     /*
     This method returns the value of current score. 
-    Example use from outside class: ScoreManager.GetScore()
+    Example use from outside class: ScoreManager.Instance.GetScore()
     */
     public int GetScore()
     {
