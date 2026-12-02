@@ -103,5 +103,13 @@ public class LevelManager : MonoBehaviour
         {
             scoreText.text = "Score: " + ScoreManager.Instance.GetScore();
         }
+        if (numCorrectText != null) // assures text object was assigned in inspector
+        {
+            numCorrectText.text = "Correct: " + ProgressTracker.GetCorrect();
+        }
+        if (numIncorrectText != null) // assures text object was assigned in inspector
+        {
+            numIncorrectText.text = "Incorrect: " + ProgressTracker.GetIncorrect();
+        }
     }
 }
