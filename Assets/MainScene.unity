@@ -6428,6 +6428,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
   levelText: {fileID: 1016323315}
   endWindow: {fileID: 1280183049}
+  scoreText: {fileID: 1456714688}
+  numCorrectText: {fileID: 261848917}
+  numIncorrectText: {fileID: 662018920}
 --- !u!1 &1853798930
 GameObject:
   m_ObjectHideFlags: 0

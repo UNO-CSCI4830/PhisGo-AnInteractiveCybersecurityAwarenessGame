@@ -17,6 +17,13 @@ public class LevelManager : MonoBehaviour
     // Window to display when a level is completed
     // The initial value is set in the Inspector window
     [SerializeField] private GameObject endWindow;
+
+    // Text objects for the feedback window. 
+    // The initial values are set in the Inspector window
+    [SerializeField] private TextMeshProUGUI scoreText; 
+    [SerializeField] private TextMeshProUGUI numCorrectText; 
+    [SerializeField] private TextMeshProUGUI numIncorrectText; 
+
     
     private int level = 1;  // begin the game at level 1
 
@@ -82,7 +89,19 @@ public class LevelManager : MonoBehaviour
         // level is complete
         if (endWindow != null && ProgressTracker.LevelComplete()) 
         {
+            UpdateText();
             endWindow.SetActive(true); 
+        }
+    }
+
+    /*
+    This method updates the text for user feedback messages
+    */
+    private void UpdateText()
+    {
+        if (scoreText != null) // assures text object was assigned in inspector
+        {
+            scoreText.text = "Score: " + ScoreManager.Instance.GetScore();
         }
     }
 }
