@@ -3,6 +3,7 @@ using TMPro;
 
 /*
 This class stores the current level the game is on and has methods to display the level
+and add a feedback window after the level is complete
 Methods to update the level will be added later.
 */
 public class LevelManager : MonoBehaviour
@@ -12,6 +13,10 @@ public class LevelManager : MonoBehaviour
 
     // Text object to display the level. The initial value is set in the Inspector window
     [SerializeField] private TextMeshProUGUI levelText; 
+
+    // Window to display when a level is completed
+    // The initial value is set in the Inspector window
+    [SerializeField] private GameObject endWindow;
     
     private int level = 1;  // begin the game at level 1
 
@@ -66,5 +71,18 @@ public class LevelManager : MonoBehaviour
         {
             levelText.text = "Level: " + level;
         }
-    }    
+    }  
+
+    /*
+    This method displays a feedback window after checking if the level is completed
+    */  
+    public void EndLevel()
+    {
+        // assures window object was assigned in inspector and then checks if
+        // level is complete
+        if (endWindow != null && ProgressTracker.LevelComplete()) 
+        {
+            endWindow.SetActive(true); 
+        }
+    }
 }

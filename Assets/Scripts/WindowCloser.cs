@@ -1,7 +1,7 @@
 using UnityEngine;
 
 /*
-This class is used when clicking on a button should close a window
+This class is used when clicking on a button should close a pop-up window
 */
 public class WindowCloser : MonoBehaviour
 {
@@ -12,6 +12,7 @@ public class WindowCloser : MonoBehaviour
     /*
     This runs automatically when the button containing this code is clicked.
     It will close the window stored in the window field
+    This will check to see if a level has been completed after closing
     */
     public void CloseWindow()
     {
@@ -19,5 +20,7 @@ public class WindowCloser : MonoBehaviour
         {
             window.SetActive(false); 
         }
+        // check to see if closing has completed the level
+        LevelManager.Instance.EndLevel(); 
     }
 }
