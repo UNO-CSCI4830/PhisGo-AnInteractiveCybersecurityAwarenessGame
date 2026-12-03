@@ -45,6 +45,6 @@ public class RegistrationManager : MonoBehaviour
     }
     public void ContinueToGame()
     {
-        SceneManager.LoadScene("MaineScene");
+        SceneManager.LoadScene("MainScene");
     }
 }
