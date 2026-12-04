@@ -12,8 +12,22 @@ public static class ProgressTracker
     internal static bool[] completed = new bool[GameData.NUM_EMAILS];
 
     // keep track of number of correct and incorrect answers
-    private static int numCorrect = 0;
-    private static int numIncorrect = 0;
+    private static int numCorrect;
+    private static int numIncorrect;
+
+    /*
+    This method initializes the two integer fields to 0;
+    
+    NOTE: the runtime tag forces Unity to run this method automatically on every single 
+    Play Mode press. It acts as a constructor since a typical constructor should not be used
+    in Unity. Unity uses caching and will not reliably run a consrtuctor on Play
+    */
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    private static void Initialize()
+    {      
+        numCorrect = 0;
+        numIncorrect = 0;    
+    }
 
     /*
     This method sets everything in the "completed" array to false. This is the desired
