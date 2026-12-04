@@ -30,33 +30,33 @@ public class InboxPreviewMaker : MonoBehaviour
 
         /* FIRST INBOX ENTRY **********************************************/
         // index 0 is the scam email preview 
-        possibleInboxTexts[0, 0] = "scam email 0"; 
+        possibleInboxTexts[0, 0] = "sender: BuyAndSelBokks@gmail.com\nsubject: Order Confirmation Needed\n\n"; 
         // index 1 is the safe email preview
-        possibleInboxTexts[0, 1] = "safe email 0";
+        possibleInboxTexts[0, 1] = "sender: BuyAndSellBooks@bsb.org\nsubject: Order Confirmation\n\n";
 
         /* SECOND INBOX ENTRY **********************************************/
         // index 0 is the scam email preview 
-        possibleInboxTexts[1, 0] = "scam email 1"; 
+        possibleInboxTexts[1, 0] = "sender: Linkedin@phishmail.com\nsubject: I Want to Connect\n\n"; 
         // index 1 is the safe email preview
-        possibleInboxTexts[1, 1] = "safe email 1";
+        possibleInboxTexts[1, 1] = "sender: invitations@linkedin.com\nsubject: Maria Lopez wants to connect with you\n\n";
 
         /* THIRD INBOX ENTRY **********************************************/
         // index 0 is the scam email preview 
-        possibleInboxTexts[2, 0] = "scam email 2"; 
+        possibleInboxTexts[2, 0] = "sender: security@firstnatl-bank-alerts.net\nsubject: URGENT!!! Your account is SUSPENDED\n\n"; 
         // index 1 is the safe email preview
-        possibleInboxTexts[2, 1] = "safe email 2";
+        possibleInboxTexts[2, 1] = "sender: statements@firstnationalbank.com\nsubject: Your October statement is ready\n\n";
 
         /* FOURTH INBOX ENTRY **********************************************/
         // index 0 is the scam email preview 
-        possibleInboxTexts[3, 0] = "scam email 3"; 
+        possibleInboxTexts[3, 0] = "sender: shipfast-delivery@gmail.com\nsubject: Package could not be delivered - pay fee now\n\n"; 
         // index 1 is the safe email preview
-        possibleInboxTexts[3, 1] = "safe email 3";
+        possibleInboxTexts[3, 1] = "sender: tracking@shipfast.com\nsubject: Your package has shipped\n\n";
 
         /* FIFTH INBOX ENTRY **********************************************/
         // index 0 is the scam email preview 
-        possibleInboxTexts[4, 0] = "scam email 4"; 
+        possibleInboxTexts[4, 0] = "sender: WINNER@free-prizes-now.xyz\nsubject: CONGRATULATIONS!!! You Have Won $1,000,000\n\n"; 
         // index 1 is the safe email preview
-        possibleInboxTexts[4, 1] = "safe email 4";
+        possibleInboxTexts[4, 1] = "sender: notices@citylibrary.org\nsubject: Library book due soon\n\n";
     }
 
     /*
