@@ -419,6 +419,7 @@ GameObject:
   - component: {fileID: 108790943}
   - component: {fileID: 108790946}
   - component: {fileID: 108790947}
+  - component: {fileID: 108790948}
   m_Layer: 5
   m_Name: Inbox3
   m_TagString: Untagged
@@ -568,6 +569,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EmailTextMaker
   emailText: {fileID: 599935071}
   inboxIndex: 3
+--- !u!114 &108790948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 108790941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
+  m_Padding: {x: 0, y: 0, z: 0, w: 0}
+  m_Softness: {x: 0, y: 0}
 --- !u!1 &134214793
 GameObject:
   m_ObjectHideFlags: 0
@@ -582,6 +597,7 @@ GameObject:
   - component: {fileID: 134214795}
   - component: {fileID: 134214798}
   - component: {fileID: 134214799}
+  - component: {fileID: 134214800}
   m_Layer: 5
   m_Name: Inbox1
   m_TagString: Untagged
@@ -731,6 +747,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EmailTextMaker
   emailText: {fileID: 599935071}
   inboxIndex: 1
+--- !u!114 &134214800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 134214793}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
+  m_Padding: {x: 0, y: 0, z: 0, w: 0}
+  m_Softness: {x: 0, y: 0}
 --- !u!1 &139704415
 GameObject:
   m_ObjectHideFlags: 0
@@ -1551,8 +1581,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 2.8700027, y: -3.1000004}
+  m_SizeDelta: {x: 175.5, y: 23.59}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &272055880
 MonoBehaviour:
@@ -1608,7 +1638,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1618,7 +1648,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -1780,8 +1810,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 2.8700027, y: -3.1399994}
+  m_SizeDelta: {x: 175.5, y: 23.45}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &294508948
 MonoBehaviour:
@@ -1837,7 +1867,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1847,7 +1877,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -2054,8 +2084,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 1.2300034, y: -2.6000004}
+  m_SizeDelta: {x: 164.64, y: 25.59}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &449998660
 MonoBehaviour:
@@ -2111,7 +2141,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -2121,7 +2151,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -3174,6 +3204,7 @@ GameObject:
   - component: {fileID: 822347512}
   - component: {fileID: 822347515}
   - component: {fileID: 822347516}
+  - component: {fileID: 822347517}
   m_Layer: 5
   m_Name: Inbox4
   m_TagString: Untagged
@@ -3323,6 +3354,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EmailTextMaker
   emailText: {fileID: 599935071}
   inboxIndex: 4
+--- !u!114 &822347517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 822347510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
+  m_Padding: {x: 0, y: 0, z: 0, w: 0}
+  m_Softness: {x: 0, y: 0}
 --- !u!1 &969999115
 GameObject:
   m_ObjectHideFlags: 0
@@ -3863,6 +3908,7 @@ GameObject:
   - component: {fileID: 1048431295}
   - component: {fileID: 1048431298}
   - component: {fileID: 1048431299}
+  - component: {fileID: 1048431300}
   m_Layer: 5
   m_Name: Inbox0
   m_TagString: Untagged
@@ -4012,6 +4058,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EmailTextMaker
   emailText: {fileID: 599935071}
   inboxIndex: 0
+--- !u!114 &1048431300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1048431293}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
+  m_Padding: {x: 0, y: 0, z: 0, w: 0}
+  m_Softness: {x: 0, y: 0}
 --- !u!1 &1097286521
 GameObject:
   m_ObjectHideFlags: 0
@@ -5495,8 +5555,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0.16000366, y: -3.1399994}
+  m_SizeDelta: {x: 164.64, y: 23.45}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1631673554
 MonoBehaviour:
@@ -5552,7 +5612,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -5562,7 +5622,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -5718,6 +5778,7 @@ GameObject:
   - component: {fileID: 1751156451}
   - component: {fileID: 1751156454}
   - component: {fileID: 1751156455}
+  - component: {fileID: 1751156456}
   m_Layer: 5
   m_Name: Inbox2
   m_TagString: Untagged
@@ -5867,6 +5928,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EmailTextMaker
   emailText: {fileID: 599935071}
   inboxIndex: 2
+--- !u!114 &1751156456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1751156449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
+  m_Padding: {x: 0, y: 0, z: 0, w: 0}
+  m_Softness: {x: 0, y: 0}
 --- !u!1 &1775844843
 GameObject:
   m_ObjectHideFlags: 0
@@ -5885,7 +5960,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1775844844
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6587,8 +6662,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 2.8700027, y: -2.67}
+  m_SizeDelta: {x: 175.5, y: 25.31}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2034371723
 MonoBehaviour:
@@ -6644,7 +6719,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -6654,7 +6729,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -6930,6 +7005,7 @@ GameObject:
   - component: {fileID: 2142903862}
   - component: {fileID: 2142903861}
   - component: {fileID: 2142903863}
+  - component: {fileID: 2142903864}
   m_Layer: 5
   m_Name: ProfileWindow
   m_TagString: Untagged
@@ -7013,6 +7089,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WindowCloser
   window: {fileID: 2142903859}
+--- !u!114 &2142903864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2142903859}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36f5f1802bfa0d942b857ff7f528ae77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: GameScripts::ProfileTextMaker
+  scoreText: {fileID: 610411652}
+  numCorrectText: {fileID: 565138429}
+  numIncorrectText: {fileID: 1364190745}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
