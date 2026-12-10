@@ -1,81 +1,50 @@
 
-# PhisGo – Installation Guide
+# PhisGo Installation Guide
 
-PhisGo is an interactive cybersecurity awareness game developed
-using Unity and C#.
+## Overview
 
-## 1. System Requirements
+PhisGo is an interactive cybersecurity awareness game
+developed using Unity and C#.
 
-- Windows computer
-- Unity Hub (for running the project from source)
-- Compatible Unity Editor version
-- Git (optional, for cloning the repository)
+## Running the Desktop Application
 
-The required Unity version can be found in
-`ProjectSettings/ProjectVersion.txt`.
+1. Download the compiled game package provided by the team.
+2. Extract the ZIP file, if applicable.
+3. Keep the executable and all accompanying game files
+   in the same folder.
+4. Launch the game using the executable.
+5. Register a new account or log in using an existing account.
+6. Click Continue to enter the main game.
 
-## 2. Running the Game from an Executable
-
-If a Windows build is available:
-
-1. Download the game build provided by the development team.
-2. Extract the downloaded ZIP file, if applicable.
-3. Keep the executable and its accompanying data files together.
-4. Double-click the game executable to launch PhisGo.
-
-Unity is not required to run the compiled game.
-
-## 3. Running the Game from Source Code
-
-### Clone the Repository
-
-Open a terminal and run:
-
-```bash
-git clone https://github.com/UNO-CSCI4830/PhisGo-AnInteractiveCybersecurityAwarenessGame.git
-```
-
-Alternatively, download the repository as a ZIP file from GitHub
-and extract it.
-
-### Open the Project in Unity
+## Running from Source Code
 
 1. Install Unity Hub.
 2. Install the Unity Editor version specified in
-   `ProjectSettings/ProjectVersion.txt`.
-3. Open Unity Hub.
-4. Select Add project from disk.
-5. Select the downloaded or cloned PhisGo project folder.
-6. Open the project and allow Unity to import the required assets
-   and packages.
+   ProjectSettings/ProjectVersion.txt.
+3. Clone or download the GitHub repository.
+4. Open the project through Unity Hub.
+5. Allow Unity to import all required assets and packages.
+6. Open Assets/Scenes/RegistrationScene.unity.
+7. Press Play to launch the game.
 
-### Launch the Game
-
-1. Navigate to `Assets/Scenes`.
-2. Open `RegistrationScene.unity`.
-3. Click the Play button in Unity.
-4. Register a new account or log in using an existing account,
-   if the login feature has been included in the selected version.
-5. Click Continue to enter the main game.
-
-## 4. Building the Game
+## Building the Application
 
 1. Open the project in Unity.
-2. Navigate to File > Build Profiles (or Build Settings,
-   depending on the Unity version).
+2. Navigate to File > Build Profiles or Build Settings.
 3. Select the Windows platform.
 4. Ensure RegistrationScene and MainScene are enabled,
    with RegistrationScene listed first.
-5. Select Build.
-6. Choose an output folder.
-7. Launch the generated executable.
+5. Click Build and select an output directory.
 
-## 5. Troubleshooting
+## Troubleshooting
 
-- Ensure the correct Unity Editor version is installed.
-- Allow Unity to finish importing all assets and packages.
+- Verify that the correct Unity Editor version is installed.
+- Ensure all required packages are imported.
 - Check the Unity Console for compilation errors.
-- Ensure RegistrationScene and MainScene are included
-  in the build scene list.
-- Do not move the executable away from its accompanying
-  Unity data files.
+- Keep the executable and accompanying data files together.
+
+## Platform Limitation
+
+The current version of PhisGo is designed as a desktop
+application. Browser-based execution and cross-browser
+compatibility have not been implemented or verified.
