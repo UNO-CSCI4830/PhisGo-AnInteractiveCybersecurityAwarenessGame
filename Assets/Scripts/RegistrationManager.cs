@@ -43,6 +43,32 @@ public class RegistrationManager : MonoBehaviour
         }
 
     }
+    //Authenticates an existing user and displays login feedback. 
+    public void LoginUser()
+    {
+        string username = usernameInput.text;
+        string password = passwordInput.text;
+
+        if (AccountManager.Login(username, password, out string message))
+        {
+            feedbackMessage.text = message;
+            feedbackMessage.color = Color.green;
+
+            usernameInput.text = "";
+            passwordInput.text = "";
+            confirmPasswordInput.text = "";
+
+            continueButton.SetActive(true);
+        }
+        else
+        {
+            feedbackMessage.text = message;
+            feedbackMessage.color = Color.red;
+
+            continueButton.SetActive(false);
+        }
+    }
+    
     // Loads the main game scene when the user clicks the continue button after successful registration.
     public void ContinueToGame()
     {

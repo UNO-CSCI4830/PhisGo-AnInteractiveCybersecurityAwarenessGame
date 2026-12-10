@@ -93,4 +93,71 @@ public static class AccountManager
         message = "Registration successful!";
         return true;
     }
+
+    //Verifies the credentials of an existing user account. 
+    public static bool Login(
+        string username,
+        string password,
+        out string message
+    )
+    {
+        return Login(username, password, out message, out _);
+    }
+
+    //Verifies the credentials of an existing user account and retrieves the user account information if the login is successful.
+    public static bool Login(
+        string username,
+        string password,
+        out string message,
+        out UserAccount userAccount
+    )
+    {
+        userAccount = null;
+        
+        //Checks for empty input.
+        if (string.IsNullOrWhiteSpace(username) || string.IsNullOrWhiteSpace(password))
+        {
+            message = "Username and password cannot be empty.";
+            return false;
+        }
+
+        //Checks if the account exists in PlayerPrefs.
+        if (!AccountExists(username))
+        {
+            message = "Account does not exist.";
+            return false;
+        }
+
+        //retrieves the stored user account information from PlayerPrefs and deserializes it from JSON.
+        string userJson = PlayerPrefs.GetString(GetAccountKey(username));
+        try {
+            UserAccount existingUser = JsonUtility.FromJson<UserAccount>(userJson);
+            if (existingUser == null || string.IsNullOrEmpty(existingUser.salt) || string.IsNullOrEmpty(existingUser.passwordHash))
+            {
+                message = "Corrupted user data.";
+                return false;
+            }
+            
+            // Hashes the entered password using the original salt. 
+            byte[] salt = Convert.FromBase64String(existingUser.salt);
+            string hashedPassword = PasswordHash(password, salt);
+
+            //Verifies the entered password. 
+            if (hashedPassword != existingUser.passwordHash)
+            {
+                message = "Incorrect password.";
+                return false;
+            }
+            userAccount = existingUser;
+            message = "Login successful!";
+            return true;
+        }
+        catch (Exception)
+        {
+            message = "Error reading user data.";
+            return false;
+        }
+       
+    }
+    
 }
