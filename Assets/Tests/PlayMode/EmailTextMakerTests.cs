@@ -18,16 +18,14 @@ namespace PhisGo.Tests.PlayMode
     */
     public class EmailTextMakerTests
     {
-        // Starting text of the text box. If it is still there after a click,
-        // the click did not change the text.
+        // Starting text of the text box. If it is still there after a click, the click did not change the text.
         private const string UNCHANGED_TEXT = "unchanged";
 
-        // inboxIndex is private (the game sets it in the Unity Inspector),
-        // so the tests use reflection to set it
+        // inboxIndex is private (the game sets it in the Unity Inspector), so the tests use reflection to set it
         private static readonly FieldInfo InboxIndexField =
             typeof(EmailTextMaker).GetField("inboxIndex", BindingFlags.NonPublic | BindingFlags.Instance);
 
-        // GameObjects made during a test, kept so they can be deleted afterwards
+        // GameObjects made during a test, kept so they can be deleted after the test
         private readonly List<GameObject> createdObjects = new List<GameObject>();
 
         // GameData's values from before the test
@@ -35,8 +33,7 @@ namespace PhisGo.Tests.PlayMode
 
         // ---- Setup and cleanup -----------------------------------------------
 
-        // Runs before each test. Saves GameData, then gives every test the same
-        // starting state: no email selected, and every email is a scam.
+        // Runs before each test. Saves GameData, then gives every test the same starting state: no email selected, and every email is a scam.
         [SetUp]
         public void SetUp()
         {
@@ -81,8 +78,7 @@ namespace PhisGo.Tests.PlayMode
 
         // ---- A. The correct email is shown -----------------------------------
 
-        // Runs 10 times (5 entries x 2 statuses). A click must show the email
-        // that matches both the entry and its status.
+        // Runs 10 times (5 entries x 2 statuses). A click must show the email that matches both the entry and its status.
         [Test]
         public void OnButtonClick_ShowsTheEmailMatchingEntryAndStatus(
             [Values(0, 1, 2, 3, 4)] int inboxIndex,
@@ -97,8 +93,7 @@ namespace PhisGo.Tests.PlayMode
                 $"Wrong email shown for entry {inboxIndex}, status {status}");
         }
 
-        // Only entry 1 is safe. Clicking it must use its own status,
-        // not the status of another entry.
+        // Only entry 1 is safe. Clicking it must use its own status, not the status of another entry.
         [Test]
         public void OnButtonClick_MixedStatuses_UsesTheClickedEntrysStatus()
         {
@@ -142,7 +137,7 @@ namespace PhisGo.Tests.PlayMode
 
         // ---- C. Bad setup is handled safely ----------------------------------
 
-        // Without a text box, nothing can be shown, but the click must not crash
+        // Without a text box, nothing can be shown, but the click must not cause an error
         [Test]
         public void OnButtonClick_NoTextBoxAssigned_DoesNotThrow()
         {
@@ -164,13 +159,12 @@ namespace PhisGo.Tests.PlayMode
                 "The current email should be set even without a text box");
         }
 
-        // -1 and 5 are just outside the valid range of 0-4. The click must not
-        // crash, change the text or change the current email.
+        // -1 and 5 are just outside the valid range of 0-4. The click must not cause an error, change the text or change the current email.
         [Test]
         public void OnButtonClick_InboxIndexOutOfRange_ChangesNothing(
             [Values(-1, 5)] int badIndex)
         {
-            // Select a valid email first, to check that it stays selected
+            // Select a valid email first, to check that it stays selected after the invalid click
             CreateMaker(3).OnButtonClick();
             EmailTextMaker badMaker = CreateMaker(badIndex);
 

@@ -3,11 +3,11 @@ using static PhisGo.Tests.PlayMode.EmailTestSupport;
 
 namespace PhisGo.Tests.PlayMode
 {
-    // Tests for GameData.getEmailStatus(index), which returns whether the email
-    // at that inbox index is a scam or safe
+    // Tests for GameData.getEmailStatus(index), which returns whether the email at that inbox index is a scam or safe
     public class GameDataGetEmailStatusTests
     {
         // The value getEmailStatus returns for an index that does not exist
+        // (the error value)
         private const int INVALID_INDEX_RESULT = -1;
 
         // GameData's values from before the test
@@ -28,8 +28,7 @@ namespace PhisGo.Tests.PlayMode
         }
 
         // Runs 10 times (5 entries x 2 statuses).
-        // All the other emails get the opposite status, so the test fails if the
-        // method reads the wrong one.
+        // All the other emails get the opposite status, so the test fails if the index is correct but the method reads the wrong one.
         [Test]
         public void GetEmailStatus_ValidIndex_ReturnsThatEntrysStatus(
             [Values(0, 1, 2, 3, 4)] int index,
@@ -49,8 +48,7 @@ namespace PhisGo.Tests.PlayMode
                 $"Wrong status returned for entry {index}");
         }
 
-        // Tests just outside the valid range (-1 and 5) and the smallest and
-        // largest possible integers
+        // Tests just outside the valid range (-1 and 5) and the smallest and largest possible integers
         [Test]
         public void GetEmailStatus_IndexOutOfRange_ReturnsMinusOne(
             [Values(int.MinValue, -1, 5, int.MaxValue)] int badIndex)

@@ -2,8 +2,7 @@ using NUnit.Framework;
 
 namespace PhisGo.Tests.PlayMode
 {
-    // Tests for GameData.updateCurrentEmailIndex(newIndex), which records the email
-    // the player is viewing. getCurrentEmailIndex() is used to check the result.
+    // Tests for GameData.updateCurrentEmailIndex(newIndex), which records the email the player is viewing. getCurrentEmailIndex() is used to check the result.
     public class GameDataUpdateCurrentEmailIndexTests
     {
         // The current email index when the player has not picked an email
@@ -12,8 +11,7 @@ namespace PhisGo.Tests.PlayMode
         // GameData's values from before the test
         private GameDataSnapshot originalGameData;
 
-        // GameData keeps its values between tests. Before each test, save them
-        // and start with no email selected.
+        // GameData keeps its values between tests. Before each test, Its values are saved and then reset to no email selected.
         [SetUp]
         public void SetUp()
         {
@@ -28,7 +26,7 @@ namespace PhisGo.Tests.PlayMode
             originalGameData.Restore();
         }
 
-        // Runs once for each valid index
+        // Runs once for each valid index. A valid index should be stored.
         [Test]
         public void UpdateCurrentEmailIndex_ValidIndex_StoresIt(
             [Values(0, 1, 2, 3, 4)] int index)
@@ -39,7 +37,7 @@ namespace PhisGo.Tests.PlayMode
                 "A valid index should be stored");
         }
 
-        // An invalid index must not replace an email that is already selected
+        // An invalid index must not replace an email that is already selected. Index 3 is selected, so an invalid index should not replace it.
         [Test]
         public void UpdateCurrentEmailIndex_IndexOutOfRange_KeepsPreviousIndex(
             [Values(int.MinValue, -1, 5, int.MaxValue)] int badIndex)
@@ -52,8 +50,7 @@ namespace PhisGo.Tests.PlayMode
                 $"Index {badIndex} should not replace the selected email");
         }
 
-        // An invalid index must not select an email. NUM_EMAILS (5) is the first
-        // index that is too large.
+        // An invalid index must not select an email. NUM_EMAILS (5) is the first index that is too large.
         [Test]
         public void UpdateCurrentEmailIndex_OutOfRangeWithNothingSelected_StaysUnselected()
         {
@@ -63,7 +60,7 @@ namespace PhisGo.Tests.PlayMode
                 "An invalid index should not select an email");
         }
 
-        // A new valid index replaces the old one
+        // A new valid index replaces the old one. Index 4 is selected, so index 0 should replace it.
         [Test]
         public void UpdateCurrentEmailIndex_SecondValidIndex_ReplacesTheFirst()
         {

@@ -44,8 +44,7 @@ namespace PhisGo.Tests.PlayMode
                 "Each row should have a scam column and a safe column");
         }
 
-        // Runs 10 times (5 entries x 2 statuses). Each slot must have the correct
-        // sender and subject, followed by a message.
+        // Runs 10 times (5 entries x 2 statuses). Each slot must have the correct sender and subject, followed by a message.
         [Test]
         public void Awake_FillsSlotWithExpectedHeaderAndABody(
             [Values(0, 1, 2, 3, 4)] int inboxIndex,
